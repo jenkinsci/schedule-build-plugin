@@ -4,7 +4,7 @@
         <j:if test="${it.isBuildable(job) and job.buildable and job.hasPermission(job.BUILD)}">
              <div class="jenkins-table__cell__button-wrapper">
                  <j:set var="href" value="${jobBaseUrl}${job.shortUrl}schedule"/>
-                 <a href="${href}" tooltip="${%ScheduleBuildColumn.Title}" class="jenkins-table__button">
+                 <a href="${href}" tooltip="${%ScheduleBuildColumn.Title}" class="jenkins-button jenkins-button--tertiary">
                      <l:icon src="symbol-calendar-outline plugin-ionicons-api" />
                  </a>
              </div>
